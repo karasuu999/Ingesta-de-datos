@@ -27,7 +27,7 @@ os.makedirs(logs_path, exist_ok=True)
 origen = "ventas.csv"
 
 # Nombre con fecha
-fecha = datetime.now().strftime("%Y%m%d_%H%M%S")
+fecha = datetime.now().strftime("%d-%m-%Y_%H-%M")
 archivo_destino = data_raw / f"ventas_{fecha}.csv"
 
 try:
